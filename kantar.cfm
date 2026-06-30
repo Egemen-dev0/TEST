@@ -2,7 +2,7 @@
 
 <style>
     .cgty-header-left {
-        width: 100%;
+        
         height: 40px;
         padding-left: 15px;
         box-sizing: border-box;
